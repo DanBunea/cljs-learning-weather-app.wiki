@@ -97,3 +97,13 @@ http://timothypratley.blogspot.ro/2015/07/you-should-be-using-figwheelreagent.ht
 5.2 2048
 
 http://blog.eikeland.se/2014/05/15/twenty48-dojo/
+
+## 6 templates
+
+6.1 reframe + tests
+
+https://github.com/Day8/re-frame-template
+
+6.2 reagent-figwheel +test
+
+https://github.com/gadfly361/reagent-figwheel
