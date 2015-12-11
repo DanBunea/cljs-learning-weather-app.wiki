@@ -14,8 +14,12 @@ The contacts app https://github.com/jonase/reagent-tutorial/blob/master/README.m
 2.2 Reagent rocks
 
  http://www.mattgreer.org/articles/reagent-rocks/
+
 2.3 debugging
+
 https://github.com/shaunlebron/How-To-Debug-CLJS
+
+
 2.4 Tips for clojurescript beginners
 
 http://rafalcieslak.svbtle.com/9-tips-for-clojurescript-beginners
