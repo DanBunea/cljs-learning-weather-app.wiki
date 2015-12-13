@@ -45,7 +45,6 @@ https://github.com/reagent-project/reagent-cookbook/tree/master/recipes/draggabl
 http://www.lispcast.com/atom-problem
 
 
-
 2.10 re-frame 
 
 https://github.com/Day8/re-frame/blob/master/README.md
@@ -83,6 +82,14 @@ https://gist.github.com/Integralist/11394651
 3.8 update multiple paths in an atom 
 
 http://stackoverflow.com/questions/22313703/update-multiple-elements-of-a-clojure-atom-within-a-single-swap-statement
+
+3.9 clojure cheat sheets
+
+http://clojure.org/cheatsheet
+
+3.10 TDD in clojure with lighttable
+
+VIDEO https://www.youtube.com/watch?v=H_teKHH_Rk0
 
 ## 4. Packages
 
